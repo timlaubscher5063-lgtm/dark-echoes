@@ -1,6 +1,5 @@
 .episodes ul {
   display: grid;
-  gap: 1ch;
   list-style-type: none;
   padding: 0.25rem;
 }
@@ -10,11 +9,13 @@
 }
 
 .episodes li {
-  padding: 1ch;
-  border-bottom: 1px solid darkgrey;
+  font-size: 1rem;
+  font-weight: 550;
+  padding: 0.75rem;
+  border-bottom: 1px solid rgb(43, 43, 43);
 }
 
 .episodes li:hover {
   cursor: pointer;
-  font-style: italic;
+  background-color: rgb(43, 43, 43);
 }
