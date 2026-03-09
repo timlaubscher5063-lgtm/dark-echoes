@@ -1,4 +1,6 @@
-function Episodes({ episodeData, setSelectedEpisode }) {
+import "./episodes.css";
+
+function Episodes({ episodeData, setSelectedEpisodeFn }) {
   return (
     <section className="episodes">
       <h2>Episodes</h2>
